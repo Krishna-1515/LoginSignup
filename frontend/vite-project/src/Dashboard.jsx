@@ -37,8 +37,9 @@ const Dashboard = () => {
     }, [isAuth])
 
     useEffect(() => {
-        fetchUserProjects()
-    }, [])
+        if (user && user.Name)
+            fetchUserProjects()
+    }, [user])
 
     useEffect(() => {
         socket.on('newuser', (data) => {

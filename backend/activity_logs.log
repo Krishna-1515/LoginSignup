@@ -3336,3 +3336,96 @@
 [2025-11-01T09:42:19.809Z] INFO: User Successfully loggedIn, Krishna
 [2025-11-01T09:42:20.096Z] INFO: Fetched projects for user: Krishna
 [2025-11-01T09:42:20.174Z] INFO: Fetched projects for user: Krishna
+[2025-11-03T05:39:18.235Z] WARN: Please Verify Your Email To Login
+[2025-11-03T05:39:31.678Z] INFO: Fetched the Users Data
+[2025-11-03T05:39:32.018Z] INFO: Fetched the Users Data
+[2025-11-03T05:40:35.535Z] WARN: Please Verify Your Email To Login
+[2025-11-03T05:42:17.996Z] WARN: Please Verify Your Email To Login
+[2025-11-03T05:44:00.273Z] INFO: New Data Added: {"ProfilePic":"Upload/1762148635277-download.jpeg","EmpId":1,"Name":"Krishna","Email":"krish501051@gmail.com","Role":"Developer","Password":"Krishna@1","isVerified":false,"VerificationToken":"brq599nt","_id":"6908411b03f7e319d8b68749","createdAt":"2025-11-03T05:43:55.413Z","updatedAt":"2025-11-03T05:43:55.413Z","__v":0}
+[2025-11-03T05:45:12.772Z] INFO: Fetched the Users Data
+[2025-11-03T05:45:43.462Z] WARN: Please Verify Your Email To Login
+[2025-11-03T05:46:11.029Z] WARN: Please Verify Your Email To Login
+[2025-11-03T05:48:13.943Z] ERROR: Error while Login: getaddrinfo ENOTFOUND ac-8kpb0tw-shard-00-02.mbb0zsy.mongodb.net
+[2025-11-03T05:48:13.947Z] ERROR: Error while Login: getaddrinfo ENOTFOUND ac-8kpb0tw-shard-00-02.mbb0zsy.mongodb.net
+[2025-11-03T05:48:33.358Z] ERROR: Error while Login: getaddrinfo ENOTFOUND ac-8kpb0tw-shard-00-02.mbb0zsy.mongodb.net
+[2025-11-03T05:49:08.851Z] WARN: Please Verify Your Email To Login
+[2025-11-03T05:50:23.855Z] WARN: Please Verify Your Email To Login
+[2025-11-03T05:54:02.697Z] INFO: Fetched the Users Data
+[2025-11-03T05:54:17.162Z] WARN: Please Verify Your Email To Login
+[2025-11-03T05:56:34.065Z] WARN: Please Verify Your Email To Login
+[2025-11-03T06:14:04.557Z] INFO: New Data Added: {"ProfilePic":"Upload/1762150439941-download.jpeg","EmpId":1,"Name":"Krishna","Email":"krish501051@gmail.com","Role":"Developer","Password":"Krishna@1","isVerified":false,"VerificationToken":"ahb2kwad","_id":"69084828cacbce4bd29b0af4","createdAt":"2025-11-03T06:14:00.091Z","updatedAt":"2025-11-03T06:14:00.091Z","__v":0}
+[2025-11-03T07:44:15.093Z] INFO: Fetched the Users Data
+[2025-11-03T07:45:29.338Z] INFO: New Data Added: {"ProfilePic":"Upload/1762155924471-download.jpeg","EmpId":1,"Name":"Krishna","Email":"krish501051@gmail.com","Role":"Developer","Password":"Krishna@1","isVerified":false,"VerificationToken":"yj1qrmlf","_id":"69085d947d24ce22ecb482ba","createdAt":"2025-11-03T07:45:24.920Z","updatedAt":"2025-11-03T07:45:24.920Z","__v":0}
+[2025-11-03T07:46:23.357Z] WARN: Please Verify Your Email To Login
+[2025-11-03T07:51:35.876Z] WARN: Invalid verification token
+[2025-11-03T07:51:35.979Z] WARN: Invalid verification token
+[2025-11-03T07:52:16.966Z] WARN: Invalid verification token
+[2025-11-03T07:52:17.034Z] WARN: Invalid verification token
+[2025-11-03T07:54:55.039Z] INFO: Email verified for user: krish501051@gmail.com
+[2025-11-03T07:54:55.124Z] WARN: Invalid verification token
+[2025-11-03T07:55:27.138Z] INFO: User Successfully loggedIn, Krishna
+[2025-11-03T07:55:27.307Z] INFO: Fetched projects for user: Krishna
+[2025-11-03T07:55:27.384Z] INFO: Fetched projects for user: Krishna
+[2025-11-03T07:55:54.685Z] INFO: User Successfully loggedIn, Krishna
+[2025-11-03T07:55:54.962Z] INFO: Fetched projects for user: Krishna
+[2025-11-03T07:55:55.060Z] INFO: Fetched projects for user: Krishna
+[2025-11-03T07:57:00.149Z] INFO: New Data Added: {"ProfilePic":"Upload/1762156615851-download.jpeg","EmpId":2,"Name":"Yuva","Email":"kit26.csbs29@gmail.com","Role":"Developer","Password":"Yuva@123","isVerified":false,"VerificationToken":"gkw7eqsc","_id":"69086047bfe5736546cf21fc","createdAt":"2025-11-03T07:56:55.954Z","updatedAt":"2025-11-03T07:56:55.954Z","__v":0}
+[2025-11-03T07:57:10.543Z] WARN: Please Verify Your Email To Login
+[2025-11-03T08:03:49.103Z] WARN: Please Verify Your Email To Login
+[2025-11-03T08:04:10.420Z] WARN: Please Verify Your Email To Login
+[2025-11-03T08:05:10.409Z] WARN: Please Verify Your Email To Login
+[2025-11-03T08:05:38.193Z] INFO: Email verified for user: kit26.csbs29@gmail.com
+[2025-11-03T08:05:38.763Z] WARN: Invalid verification token
+[2025-11-03T08:05:43.269Z] INFO: User Successfully loggedIn, Yuva
+[2025-11-03T08:05:43.733Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:05:43.938Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:05:52.191Z] INFO: Fetched the Users Data
+[2025-11-03T08:05:54.899Z] INFO: Fetched EmpId: 2
+[2025-11-03T08:05:55.847Z] INFO: Data Deleted successfully: {"_id":"69086047bfe5736546cf21fc","ProfilePic":"Upload/1762156615851-download.jpeg","EmpId":2,"Name":"Yuva","Email":"kit26.csbs29@gmail.com","Role":"Developer","Password":"Yuva@123","isVerified":true,"VerificationToken":null,"createdAt":"2025-11-03T07:56:55.954Z","updatedAt":"2025-11-03T08:05:37.805Z","__v":0}
+[2025-11-03T08:07:53.530Z] INFO: New Data Added: {"ProfilePic":"Upload/1762157269520-download.jpeg","EmpId":2,"Name":"Yuva","Email":"kit26.csbs29@gmail.com","Role":"Developer","Password":"Yuva@123","isVerified":false,"VerificationToken":"pzpvzras","_id":"690862d59eb6d9c99dfccb7e","createdAt":"2025-11-03T08:07:49.709Z","updatedAt":"2025-11-03T08:07:49.709Z","__v":0}
+[2025-11-03T08:08:07.994Z] INFO: Email verified for user: kit26.csbs29@gmail.com
+[2025-11-03T08:08:08.228Z] INFO: Email verified for user: kit26.csbs29@gmail.com
+[2025-11-03T08:08:23.039Z] INFO: User Successfully loggedIn, Yuva
+[2025-11-03T08:08:23.458Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:08:23.734Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:08:35.255Z] INFO: Fetched the Users Data
+[2025-11-03T08:08:55.514Z] INFO: Fetched the EmpId: 2
+[2025-11-03T08:08:55.696Z] INFO: Data updated successfully: {"_id":"690862d59eb6d9c99dfccb7e","ProfilePic":"C:\\fakepath\\Screenshot (2).png","EmpId":2,"Name":"Yuva","Email":"kit26.csbs29@gmail.com","Role":"Developer","Password":"Yuva@123","isVerified":true,"VerificationToken":"pzpvzras","createdAt":"2025-11-03T08:07:49.709Z","updatedAt":"2025-11-03T08:08:55.604Z","__v":0}
+[2025-11-03T08:11:10.292Z] INFO: Fetched the Users Data
+[2025-11-03T08:11:22.019Z] INFO: User Successfully loggedIn, Yuva
+[2025-11-03T08:11:22.178Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:11:22.258Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:12:32.811Z] INFO: Fetched the EmpId: 2
+[2025-11-03T08:12:32.968Z] INFO: Data updated successfully: {"_id":"690862d59eb6d9c99dfccb7e","ProfilePic":"C:\\fakepath\\download.jpeg","EmpId":2,"Name":"Yuva","Email":"kit26.csbs29@gmail.com","Role":"Developer","Password":"Yuva@123","isVerified":true,"VerificationToken":"pzpvzras","createdAt":"2025-11-03T08:07:49.709Z","updatedAt":"2025-11-03T08:12:32.884Z","__v":0}
+[2025-11-03T08:12:36.679Z] INFO: Fetched the Users Data
+[2025-11-03T08:18:03.428Z] INFO: Fetched the Users Data
+[2025-11-03T08:19:25.482Z] INFO: User Successfully loggedIn, Yuva
+[2025-11-03T08:19:25.736Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:19:25.806Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:21:45.348Z] INFO: Fetched the Users Data
+[2025-11-03T08:21:57.318Z] INFO: Fetched the Users Data
+[2025-11-03T08:23:24.974Z] INFO: Fetched the Users Data
+[2025-11-03T08:23:39.800Z] INFO: User Successfully loggedIn, Yuva
+[2025-11-03T08:23:39.986Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:23:40.075Z] INFO: Fetched projects for user: Yuva
+[2025-11-03T08:23:46.492Z] INFO: Fetched the Users Data
+[2025-11-03T08:25:10.425Z] INFO: Fetched the Users Data
+[2025-11-03T08:37:23.684Z] INFO: Fetched the Users Data
+[2025-11-03T08:43:03.445Z] INFO: Fetched the Users Data
+[2025-11-03T08:44:17.109Z] INFO: Fetched the Users Data
+[2025-11-03T08:48:55.476Z] INFO: Fetched the Users Data
+[2025-11-03T08:51:25.126Z] INFO: Fetched the Users Data
+[2025-11-03T08:55:20.057Z] INFO: Fetched the Users Data
+[2025-11-03T08:55:55.098Z] INFO: Fetched the Users Data
+[2025-11-03T09:00:11.688Z] INFO: Fetched the Users Data
+[2025-11-03T09:00:17.010Z] INFO: Fetched the Users Data
+[2025-11-03T09:00:52.349Z] INFO: Fetched the Users Data
+[2025-11-03T09:03:30.943Z] INFO: Fetched the Users Data
+[2025-11-03T09:04:22.466Z] INFO: Fetched the Users Data
+[2025-11-03T09:04:47.244Z] INFO: Fetched the EmpId: 1
+[2025-11-03T09:04:47.445Z] INFO: Data updated successfully: {"_id":"69085d947d24ce22ecb482ba","ProfilePic":"Upload/1762160687237-download.jpeg","EmpId":1,"Name":"Krishna","Email":"krish501051@gmail.com","Role":"Developer","Password":"Krishna@1","isVerified":true,"VerificationToken":null,"createdAt":"2025-11-03T07:45:24.920Z","updatedAt":"2025-11-03T09:04:47.338Z","__v":0}
+[2025-11-03T09:05:15.818Z] INFO: Fetched the EmpId: 2
+[2025-11-03T09:05:16.032Z] INFO: Data updated successfully: {"_id":"690862d59eb6d9c99dfccb7e","ProfilePic":"Upload/1762160715813-KAMESH_Professional pic.jpg","EmpId":2,"Name":"Yuva","Email":"kit26.csbs29@gmail.com","Role":"Developer","Password":"Yuva@123","isVerified":true,"VerificationToken":"pzpvzras","createdAt":"2025-11-03T08:07:49.709Z","updatedAt":"2025-11-03T09:05:15.937Z","__v":0}
+[2025-11-03T09:05:24.730Z] INFO: Fetched EmpId: 2
+[2025-11-03T09:05:24.929Z] INFO: Data Deleted successfully: {"_id":"690862d59eb6d9c99dfccb7e","ProfilePic":"Upload/1762160715813-KAMESH_Professional pic.jpg","EmpId":2,"Name":"Yuva","Email":"kit26.csbs29@gmail.com","Role":"Developer","Password":"Yuva@123","isVerified":true,"VerificationToken":"pzpvzras","createdAt":"2025-11-03T08:07:49.709Z","updatedAt":"2025-11-03T09:05:15.937Z","__v":0}
+[2025-11-03T09:06:18.358Z] INFO: Fetched the Users Data

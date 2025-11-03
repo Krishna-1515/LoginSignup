@@ -8,6 +8,7 @@ let io;
 const initializeSocketio = (Socket) => {
     io = Socket;
 }
+const EmailVerificationinfo = require('../utils/Emailverification')
 
 const getUser = async (req, res) => {
     try {
@@ -36,7 +37,6 @@ const createUser = async (req, res) => {
     try {
         const { EmpId, Name, Email, Role, Password } = req.body;
         const ProfilePic = req.file ? `Upload/${req.file.filename}` : null
-        console.log('File received:', ProfilePic);
         if (!ProfilePic || !EmpId || !Name || !Email || !Role || !Password) {
             logger.error('Fill all the fields')
             return res.status(400).json({ message: 'Fill all the fields' })
@@ -51,8 +51,11 @@ const createUser = async (req, res) => {
         // const newData = { EmpId, Name, Role, Password };
         // Users.push(newData);
         // userCache.set(EmpId, newData)
-        const newData = await UsersData.create({ ProfilePic, EmpId, Name, Email, Role, Password })
+        const VerificationToken = Math.random().toString(36).slice(-8)
+        const newData = await UsersData.create({ ProfilePic, EmpId, Name, Email, Role, Password, isVerified: false, VerificationToken })
         // io.emit('newuser', { message: `UserName: ${Name}` })
+        const verficationLink = `${process.env.FRONTEND_URL}/verifyemail/${VerificationToken}`
+        await EmailVerificationinfo(Email, Name, verficationLink)
         io.emit("dataAdded", newData);
         logger.info(`New Data Added: ${JSON.stringify(newData)}`)
         return res.status(200).json({ message: 'Data Added', data: newData });
@@ -66,7 +69,8 @@ const updatedata = async (req, res) => {
     try {
         const { EmpId } = req.params;
         logger.info(`Fetched the EmpId: ${EmpId}`)
-        const { ProfilePic, Name, Email, Role, Password } = req.body;
+        const { Name, Email, Role, Password } = req.body;
+        const ProfilePic = req.file ? `Upload/${req.file.filename}` : req.body.ProfilePic
         if (!ProfilePic || !EmpId || !Name || !Email || !Role || !Password) {
             logger.error('Fill all the fields')
             return res.status(400).json({ message: 'Fill all the fields' })
@@ -134,6 +138,10 @@ const loginUser = async (req, res) => {
             logger.error('Invalid Login credentials')
             return res.status(401).json({ message: 'Invalid Login credentials' })
         }
+        if (!user.isVerified) {
+            logger.warn('Please Verify Your Email To Login');
+            return res.status(400).json({ message: 'Please verify your email before login' });
+        }
         const token = jwt.sign(
             { EmpId: user.EmpId, Name: user.Name, Role: user.Role },
             process.env.SECRET_KEY,
@@ -166,4 +174,22 @@ const SearchUsers = async (req, res) => {
     }
 }
 
-module.exports = { getUser, createUser, updatedata, deletedata, loginUser, initializeSocketio, SearchUsers }
+const VerifyEmail = async (req, res) => {
+    try {
+        const { token } = req.params
+        const user = await UsersData.findOne({ VerificationToken: token })
+        if (!user) {
+            logger.warn('Invalid verification token');
+            return res.status(400).json({ message: 'Invalid Token' })
+        }
+        user.isVerified = true
+        await user.save()
+        logger.info(`Email verified for user: ${user.Email}`);
+        return res.status(200).json({ message: 'Email verified successfully' });
+    } catch (error) {
+        logger.error(`Error while Login: ${error.message}`)
+        return res.status(500).json({ message: 'Server Error' })
+    }
+}
+
+module.exports = { getUser, createUser, updatedata, deletedata, loginUser, initializeSocketio, SearchUsers, VerifyEmail }

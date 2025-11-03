@@ -1,5 +1,6 @@
-import { Button, Form, Input, Modal, Table, Typography } from 'antd'
+import { Button, Form, Input, Modal, Table, Typography, Upload } from 'antd'
 import axios from 'axios'
+import { UploadOutlined } from '@ant-design/icons'
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
 // import { useDispatch, useSelector } from 'react-redux'
@@ -28,6 +29,7 @@ const UserData = () => {
     const gridRef = useRef()
     const canceltokenRef = useRef()
     const [searchval, setSearchval] = useState('')
+    const [fileList, setFileList] = useState([])
 
     const datasource = useMemo(() => ({
         getRows: async (params) => {
@@ -120,8 +122,16 @@ const UserData = () => {
 
     const handleUpdate = async (val) => {
         try {
-            await axios.put(`http://localhost:5000/User/update/${edituser.EmpId}`, val, {
+            const formData = new FormData()
+            formData.append("ProfilePic", fileList[0].originFileObj)
+            formData.append("EmpId", val.EmpId)
+            formData.append("Name", val.Name)
+            formData.append("Email", val.Email)
+            formData.append("Role", val.Role)
+            formData.append("Password", val.Password)
+            await axios.put(`http://localhost:5000/User/update/${edituser.EmpId}`, formData, {
                 headers: {
+                    "Content-type": "multipart/form-data",
                     Authorization: `Bearer ${token}`
                 }
             })
@@ -203,14 +213,23 @@ const UserData = () => {
             field: 'ProfilePic',
             cellRenderer: (params) => {
                 return params.value ? (
-                    <img
-                        src={`http://localhost:5000/${params.value}`}
-                        alt='ProfilePic'
-                        style={{ width: 50, height: 50, borderRadius: '50%', objectFit: 'cover' }}
-                    />
-                ) : 'No Image'
+                    <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
+                        <img
+                            src={`http://localhost:5000/${params.value}`}
+                            alt='ProfilePic'
+                            style={{
+                                width: 50,
+                                height: 50,
+                                borderRadius: '50%',
+                                objectFit: 'cover',
+                            }}
+                        />
+                    </div>
+                ) : (
+                    'No Image'
+                )
             },
-            width: 150
+            width: 120,
         },
         {
             headerName: 'Name',
@@ -332,6 +351,7 @@ const UserData = () => {
                     rowModelType="serverSide"
                     columnDefs={columnDefs}
                     domLayout="autoHeight"
+                    rowHeight={60}
                     getRowId={(params) => String(params?.data?.EmpId)}
                     onGridReady={onGridReady}
                     cacheBlockSize={5}
@@ -359,7 +379,15 @@ const UserData = () => {
                                 { required: true, message: 'Enter a Picture' }
                             ]}
                         >
-                            <Input type='file' placeholder='Enter ProfilePic' size='large' className='w-80' />
+                            <Upload
+                                beforeUpload={() => false}
+                                fileList={fileList}
+                                onChange={({ fileList }) => setFileList(fileList)}
+                                accept='image/*'
+                                maxCount={1}
+                            >
+                                <Button icon={<UploadOutlined />}>Upload ProfilePic</Button>
+                            </Upload>
                         </Form.Item>
                         <Form.Item
                             label='EmpId'
