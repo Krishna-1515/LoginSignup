@@ -1,4 +1,4 @@
-import { Button, Form, Input, Typography, Upload } from 'antd'
+import { Button, Form, Input, message, Typography, Upload } from 'antd'
 import { UploadOutlined } from '@ant-design/icons'
 import axios from 'axios'
 import { useNavigate } from 'react-router'
@@ -32,6 +32,7 @@ const signup = () => {
             await axios.post(`http://localhost:5000/User/add`, formData, {
                 headers: { "Content-type": "multipart/form-data" }
             })
+            message.success("Signup successful! Please check your email to verify your account.")
             navigate('/')
         } catch (error) {
             console.log(error)

@@ -15,8 +15,14 @@ const LoginPage = () => {
             login(res?.data?.data, res?.data?.token)
             navigate('/dashboard')
         } catch (error) {
-            alert('Invalid Login Credentials')
-            console.log(error)
+            if (error.response) {
+                const msg = error.response.data.message
+                if (msg === 'Please verify your email before login')
+                    alert('Please verify your email')
+                else if (msg === 'Invalid Login credentials')
+                    alert('Invalid Login credentials')
+            } else
+                console.log(error)
         }
     }
 
